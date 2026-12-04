@@ -397,6 +397,20 @@
         "name": "Lucas Saldanha Werneck",
         "url": "https://github.com/lucas-saldanha-werneck"
       }
+    },
+    {
+      "name": "update-check",
+      "source": {
+        "source": "github",
+        "repo": "lucas-saldanha-werneck/claude-update-check"
+      },
+      "description": "Answers what is new in a Claude Code version and whether it will break your setup: changelog read against your settings, hooks, mods and scripts.",
+      "category": "scripts",
+      "homepage": "https://github.com/lucas-saldanha-werneck/claude-update-check",
+      "author": {
+        "name": "Lucas Saldanha Werneck",
+        "url": "https://github.com/lucas-saldanha-werneck"
+      }
     }
   ]
 }
