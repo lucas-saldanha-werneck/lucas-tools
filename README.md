@@ -3,7 +3,7 @@
 [![validate](https://github.com/lucas-saldanha-werneck/lucas-tools/actions/workflows/test.yml/badge.svg)](https://github.com/lucas-saldanha-werneck/lucas-tools/actions/workflows/test.yml)
 [![License](https://img.shields.io/github/license/lucas-saldanha-werneck/lucas-tools)](LICENSE)
 
-28 AI tools for Claude Code (skills, hooks, mods and commands): Claude checks its own work and learns from your corrections; sessions survive restarts and /clear, get archived before deletion, and open from your phone or a terminal; side panes for assumptions and ideas; secrets from password managers; Mac control even when locked; scheduled runs; multi-LLM opinions; blocked-site access; a guard that keeps automation from stealing your screen focus.
+29 AI tools for Claude Code (skills, hooks, mods and commands): Claude checks its own work and learns from your corrections; sessions survive restarts and /clear, get archived before deletion, and open from your phone or a terminal; side panes for assumptions and ideas; secrets from password managers; Mac control even when locked; scheduled runs; a changelog check against your setup for each Claude Code update; multi-LLM opinions; blocked-site access; a guard that keeps automation from stealing your screen focus.
 
 Four of them in 30 seconds each. Tap a GIF to open the video; every plugin below has a demo link.
 
@@ -80,6 +80,7 @@ Then install the ones you want, for example:
 ## Scripts
 
 - **[api-credit](https://github.com/lucas-saldanha-werneck/api-credit)** ([demo](https://lucas-saldanha-werneck.github.io/api-credit/demo.mp4)): runs `claude -p` scripts on your plan's monthly API credit first, and on the subscription when the API refuses, so the credit is used and no job stops when it ends.
+- **[update-check](https://github.com/lucas-saldanha-werneck/claude-update-check)**: answers what is new in a Claude Code version and whether it will break your setup, by reading the changelog against your settings, hooks, mods and `claude -p` scripts.
 
 ## Command-line tools
 
