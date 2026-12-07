@@ -3,7 +3,7 @@
 [![validate](https://github.com/lucas-saldanha-werneck/lucas-tools/actions/workflows/test.yml/badge.svg)](https://github.com/lucas-saldanha-werneck/lucas-tools/actions/workflows/test.yml)
 [![License](https://img.shields.io/github/license/lucas-saldanha-werneck/lucas-tools)](LICENSE)
 
-29 AI tools for Claude Code (skills, hooks, mods and commands): Claude checks its own work and learns from your corrections; sessions survive restarts and /clear, get archived before deletion, and open from your phone or a terminal; side panes for assumptions and ideas; secrets from password managers; Mac control even when locked; scheduled runs; a changelog check against your setup for each Claude Code update; multi-LLM opinions; blocked-site access; a guard that keeps automation from stealing your screen focus.
+30 AI tools for Claude Code (skills, hooks, mods and commands): Claude checks its own work and learns from your corrections; sessions survive restarts and /clear, get archived before deletion, and open from your phone or a terminal; side panes for assumptions and ideas; secrets from password managers; Mac control even when locked; scheduled runs; a changelog check against your setup for each Claude Code update; multi-LLM opinions; blocked-site access; a guard that keeps automation from stealing your screen focus.
 
 Four of them in 30 seconds each. Tap a GIF to open the video; every plugin below has a demo link.
 
@@ -36,6 +36,7 @@ Then install the ones you want, for example:
 
 - **[save-clear](https://github.com/lucas-saldanha-werneck/save-clear)** ([demo](https://lucas-saldanha-werneck.github.io/save-clear/demo.mp4)): saves decisions and next steps, clears the context, and the next session starts from them. You stop managing context by hand.
 - **[session-keeper](https://github.com/lucas-saldanha-werneck/session-keeper)** ([demo](https://lucas-saldanha-werneck.github.io/session-keeper/demo.mp4)): restart your Mac, iTerm2 or one Claude Code session without losing windows or conversations. It takes a snapshot, then reopens and resumes each session. macOS.
+- **[session-park](https://github.com/lucas-saldanha-werneck/session-park)**: a page on your phone to close idle Claude Code terminal sessions and reopen them later in the same window, with the conversation and Remote Control; it also shows the Mac's CPU, memory pressure and swap, and which apps use the most. macOS, iTerm2 + tmux.
 - **[remote-sessions](https://github.com/lucas-saldanha-werneck/remote-sessions)** ([demo](https://lucas-saldanha-werneck.github.io/remote-sessions/demo.mp4)): open, resume or fork Claude Code sessions on your computer from your phone, each in a new terminal window with Remote Control on, and move a session between the desktop app and a terminal.
 - **[subsessions](https://github.com/lucas-saldanha-werneck/subsessions)**: run long tasks in Code Mode in a separate Claude Code session, started in hidden tmux and driven with cross-session messages from a session that keeps Remote Control on.
 - **[session-archive](https://github.com/lucas-saldanha-werneck/session-archive)** ([demo](https://lucas-saldanha-werneck.github.io/session-archive/demo.mp4)): copies each Claude Code conversation (a readable digest plus the full transcript) to an archive before Claude Code deletes old ones.
