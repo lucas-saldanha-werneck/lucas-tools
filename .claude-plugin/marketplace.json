@@ -425,6 +425,20 @@
         "name": "Lucas Saldanha Werneck",
         "url": "https://github.com/lucas-saldanha-werneck"
       }
+    },
+    {
+      "name": "sync-curated-content",
+      "source": {
+        "source": "github",
+        "repo": "lucas-saldanha-werneck/sync-curated-content"
+      },
+      "description": "Raindrop saves become notes in a Markdown wiki, via a self-hosted service; Claude checks, retries or undoes it.",
+      "category": "knowledge",
+      "homepage": "https://github.com/lucas-saldanha-werneck/sync-curated-content",
+      "author": {
+        "name": "Lucas Saldanha Werneck",
+        "url": "https://github.com/lucas-saldanha-werneck"
+      }
     }
   ]
 }
